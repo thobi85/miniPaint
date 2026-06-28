@@ -1,5 +1,5 @@
 # Use official Node.js based on Alpine
-FROM node:current-alpine
+FROM node:22-alpine
 
 # Create dir for application
 WORKDIR /usr/src/app
